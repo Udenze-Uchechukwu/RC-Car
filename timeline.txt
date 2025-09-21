@@ -1,0 +1,62 @@
+Milestones
+
+
+Milestone 1: Hello Car (Week 1–2)
+
+Assemble chassis + motors + Uno + motor driver.
+
+Write simple Arduino sketch: spin wheels forward/backward.
+
+Deliverable: Video of wheels spinning on command.
+
+
+
+Milestone 2: Remote Control (Week 3–4)
+
+Connect IR receiver and decode signals from remote.
+
+Map buttons → car movement (forward, back, left, right).
+
+Deliverable: Car driven with IR remote.
+
+(Optional swap: Bluetooth module → control car with phone app.)
+
+
+
+Milestone 3: Obstacle Detection (Week 5–6)
+
+Add ultrasonic sensor on front of car.
+
+If object < X cm, stop or reverse.
+
+Use interrupts/timers for cleaner response.
+
+Deliverable: Video of car avoiding walls.
+
+
+
+Milestone 4: Control Loops / Line Following (Week 7–8)
+
+Add IR line sensors underneath car.
+
+Implement basic line-following logic (turn if drifting off track).
+
+OR use PID controller for smoother motor speed control.
+
+Deliverable: Car follows a black line on white surface.
+
+
+
+Milestone 5: Documentation (Week 9–10)
+
+Clean up Arduino code, comment it.
+
+Write README.md with:
+
+Parts list
+
+Wiring diagrams (Fritzing or hand-drawn + photo)
+
+Explanation of logic (flowcharts optional)
+
+Short demo video embedded.
