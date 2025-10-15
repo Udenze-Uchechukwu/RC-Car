@@ -23,7 +23,7 @@ This project explores embedded system design by building a remotely controlled a
 
 ---
 
-## 🏁 Current Milestone
+## Current Milestone
 
 ### Milestone <1> - *Hello Car*
 
@@ -40,12 +40,12 @@ This project explores embedded system design by building a remotely controlled a
 
 ### **How to Run**
 
-<!-- 1. Open `src/stage1_motor_test/motor_test.ino` in Arduino IDE.
+1. Open `src/stage1_motor_test/motor_test.ino` in Arduino IDE.
 2. Connect Uno via USB and upload.
-3. The car should move forward, reverse. turn left and turn right in a loop. -->
+3. The car should move forward, reverse. turn left and turn right in a loop.
 
 **Demo:**
-<!-- [Demo Video](media/hello_car_demo.mp4) -->
+[Demo Video](media/hello_car_demo.mp4)
 
 ---
 
