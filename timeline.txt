@@ -1,62 +1,112 @@
-Milestones
+Milestone 1: Hello Car (Weeks 1 – 2)
+
+Goal: Assemble the chassis and get the motors spinning under Arduino control.
+
+Tasks:
+
+Assemble chassis, motors, motor driver (L298N), and Elegoo Uno R3.
+
+Verify wiring for each motor.
+
+Write a simple Arduino sketch (motor_test.ino) to:
+
+Move forward for 2 s
+
+Stop for 1 s
+
+Reverse for 2 s
+
+Adjust PWM values for smooth motion.
+
+Deliverable:
+Video showing wheels spinning on command.
+Documentation: Wiring diagram + short note on motor wiring logic.
 
 
-Milestone 1: Hello Car (Week 1–2)
+Milestone 2: Remote Control (Weeks 3 – 4)
 
-Assemble chassis + motors + Uno + motor driver.
+Goal: Add remote control via IR or Bluetooth.
 
-Write simple Arduino sketch: spin wheels forward/backward.
+Tasks:
 
-Deliverable: Video of wheels spinning on command.
+Connect IR receiver to Uno and use the IRremote library.
 
+Decode button signals from IR remote.
 
+Map remote buttons to movement functions:
 
-Milestone 2: Remote Control (Week 3–4)
+Forward → motors forward
 
-Connect IR receiver and decode signals from remote.
+Back → reverse
 
-Map buttons → car movement (forward, back, left, right).
+Left/Right → turn
 
-Deliverable: Car driven with IR remote.
+Stop → brake
 
-(Optional swap: Bluetooth module → control car with phone app.)
+(Optional swap) Replace IR with a Bluetooth module (HC-05) and control via phone app.
 
+Deliverable:
+Video of car being driven via IR remote (or phone app).
+Documentation: Decoded button map + control-flow diagram.
 
+Milestone 3: Obstacle Detection (Weeks 5 – 6)
 
-Milestone 3: Obstacle Detection (Week 5–6)
+Goal: Give the car awareness using an ultrasonic sensor.
 
-Add ultrasonic sensor on front of car.
+Tasks:
 
-If object < X cm, stop or reverse.
+Mount HC-SR04 sensor at the front of the car.
 
-Use interrupts/timers for cleaner response.
+Measure distance continuously.
 
-Deliverable: Video of car avoiding walls.
+If an object < X cm:
 
+Stop or reverse.
 
+(Optional) Flash LED or buzzer as alert.
 
-Milestone 4: Control Loops / Line Following (Week 7–8)
+Optimize using timer interrupts instead of simple delays.
 
-Add IR line sensors underneath car.
+Deliverable:
+Video of car detecting obstacles and avoiding collisions.
+Documentation: Logic diagram + test results for different obstacle distances.
 
-Implement basic line-following logic (turn if drifting off track).
+Milestone 4: Control Loops / Line Following (Weeks 7 – 8)
 
-OR use PID controller for smoother motor speed control.
+Goal: Introduce closed-loop control or basic autonomy.
 
-Deliverable: Car follows a black line on white surface.
+Option A – Line Following:
 
+Mount IR line sensors underneath.
 
+Implement basic line-following logic:
 
-Milestone 5: Documentation (Week 9–10)
+If left sensor off track → turn left slightly.
 
-Clean up Arduino code, comment it.
+If right sensor off track → turn right slightly.
 
-Write README.md with:
+Option B – PID Control:
 
-Parts list
+Fine-tune motor speed control using a simple PID algorithm for smoother turning.
 
-Wiring diagrams (Fritzing or hand-drawn + photo)
+Deliverable:
+Video of car following a black line or maintaining smooth, balanced speed.
+Documentation: PID/logic explanation + performance notes.
 
-Explanation of logic (flowcharts optional)
+Milestone 5: Brain Car (Weeks 9 – 10, Stretch Goal)
 
-Short demo video embedded.
+Goal: Integrate Raspberry Pi 4 for higher-level control.
+
+Tasks:
+
+Connect Pi to Arduino via USB serial.
+
+Write Python script on Pi to send commands (F, B, L, R).
+
+Implement keyboard control or basic web interface.
+
+Log sensor data or camera feed on Pi.
+
+Deliverable:
+Video showing remote control from Pi terminal or web dashboard.
+Documentation: Communication protocol + system diagram (Pi↔Arduino).

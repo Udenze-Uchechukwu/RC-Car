@@ -3,18 +3,16 @@
 ## Week 1 - Hello Car (Chassis Building and Wiring)
 
 - Assembled car chassis.
-- Mounted L298N motor driver and connected to Uno:
-  - - IN1 → D9
-    - IN2 → D8
-    - IN3 → D7
-    - IN4 → D6
-    - ENA → D10 (PWM)
-    - ENB → D5 (PWM)
+- Mounted L293D motor driver and connected to the Uno Board.
+- Plan to test the connections in the coming week.
 
-### Challenges
+Detailed Notes: [`notes.md`](../src/Milestone1_motor_test/notes.md)
 
-- Soldering was a lot harder than I expected
+## Week 2- Hello Car (Motor Test)
 
-### Next Steps
+- Wrote and ran the first motor test: [`motor_test.ino`](../src/Milestone1_motor_test/motor_test.ino)
+- Encountered issue with L293D current limits — motors underpowered.
+- Confirmed diagnosis using multimeter.
+- Plan to upgrade to L298N driver in the coming week.
 
-- Write motor test file and test the connections
+Detailed Notes: [`notes.md`](../src/Milestone1_motor_test/notes.md)

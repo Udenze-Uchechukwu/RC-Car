@@ -1,23 +1,55 @@
 # RC-Car
-🚗 RC Car Project
-RC Car that will remote-drive, avoid obstacles and follow an line
-##### Core Focus: Embedded C, Sensors, Motor Control, Interrupts
 
-### Features (bulleted list, even if not done yet).
-- Can be driven Remotely (IR/Bluetooth)
-- Detect Obstacles (ultrasonic sensor)
-- Follow a line
-- Use Basic PID for smooth driving
+A personal robotics project integrating hardware and software using an Arduino (Elegoo Uno R3) and Raspberry Pi 4.
 
-### Hardware list (with links).
+## Overview
 
-### How to build/run (instructions).
+This project explores embedded system design by building a remotely controlled and partially autonomous RC car.
 
-### Demo (link to video/GIF).
+### Milestones
 
-### Future work (stuff you didn’t get to).
-- Pi 4 upgrade 
-- USB webcam 
+1. **Hello Car (Week 1–2):** Basic motor control on Arduino
+2. **Remote Control (Weeks 3 – 4):** Add remote control via IR or Bluetooth.
+3. **Obstacle Detection (Weeks 5 – 6):** Give the car awareness using an ultrasonic sensor.
+4. **Control Loops / Line Following (Weeks 7 – 8):** Introduce closed-loop control or basic autonomy.
+5. **Brain Car (Week 6–8, Stretch Goals):** Integrate Raspberry Pi 4 for higher-level control.
+
+### Stretch Goals
+
+- USB webcam
 - WIFI remote control
 - OpenCV for vision-based Driving
 - Networking: Using WIFI from phone or laptop
+
+---
+
+## 🏁 Current Milestone
+
+### Milestone <1> - *Hello Car*
+
+**Goal:** Assemble the chassis and get the motors spinning on command.
+**Deliverable:** Video of wheels spinning forward, backward, left and right.
+
+### **Hardware Used**
+
+- Elegoo Uno R3
+- ~~L293D motor driver~~
+- 2 L298N motor drivers
+- 4 DC motors
+- 6V battery pack
+
+### **How to Run**
+
+<!-- 1. Open `src/stage1_motor_test/motor_test.ino` in Arduino IDE.
+2. Connect Uno via USB and upload.
+3. The car should move forward, reverse. turn left and turn right in a loop. -->
+
+**Demo:**
+<!-- [Demo Video](media/hello_car_demo.mp4) -->
+
+---
+
+## Documentation
+
+- Current Wiring Diagram: [`wiring_diagram.png`](docs/Basic Wiring Diagram Rc-car.pdf)
+- Progress Notes: [`docs/progress_notes.md`](docs/progress_notes.md)
