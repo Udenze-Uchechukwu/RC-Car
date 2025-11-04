@@ -34,9 +34,10 @@ This project explores embedded system design by building a remotely controlled a
 
 - Elegoo Uno R3
 - ~~L293D motor driver~~
-- 2 L298N motor drivers
+- 1 L298N motor drivers
 - 4 DC motors
-- 6V battery pack
+- ~~6V battery pack~~
+- 7.4V battery pack
 
 ### **How to Run**
 
