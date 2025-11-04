@@ -23,7 +23,7 @@ This project explores embedded system design by building a remotely controlled a
 
 ---
 
-## Current Milestone
+## Current Complete Milestone
 
 ### Milestone <1> - *Hello Car*
 
@@ -46,11 +46,29 @@ This project explores embedded system design by building a remotely controlled a
 3. The car should move forward, reverse. turn left and turn right in a loop.
 
 **Demo:**
-[Demo Video](media/hello_car_demo.mp4)
-
----
+[Demo Video](media/Milestone1_motor_test/hello_car_demo.mp4)
 
 ## Documentation
 
 - Current Wiring Diagram: [`wiring_diagram.png`](docs/Basic Wiring Diagram Rc-car.pdf)
 - Progress Notes: [`docs/progress_notes.md`](docs/progress_notes.md)
+
+---
+
+## Current In-Progress Milestone
+
+### Milestone <2> - *Remote Control*
+
+**Goal:** Add remote control via IR or Bluetooth.
+**Deliverable:** Video of car being driven via IR remote (or phone app).
+
+### **Hardware In-Use**
+
+- Elegoo Uno R3
+- 1 L298N motor drivers
+- 4 DC motors
+- 7.4V battery pack
+
+**Documentation:** Decoded button map + control-flow diagram.
+
+---
